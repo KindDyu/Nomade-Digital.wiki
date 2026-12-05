@@ -8,7 +8,7 @@ Documento de referência rápida sobre a camada base do Bitcoin, suas principais
 
 | Rede | Tipo | Mecanismo Base | Velocidade | Trade-off Principal |
 | :--- | :--- | :--- | :--- | :--- |
-| **Bitcoin (BTC)** | Layer 1 | Proof of Work (PoW) | ~30–60 min | Baixa escalabilidade (3–7 TPS) |
+| **Bitcoin** | Layer 1 | Proof of Work (PoW) | ~30–60 min | Baixa escalabilidade (3–7 TPS) |
 | **Lightning Network** | Layer 2 | Canais de Pagamento (HTLC) | ~1 seg | Gestão de canais e liquidez de entrada |
 | **Liquid Network** | Sidechain | Federação (15 Functionaries) | ~1–2 min | Confiança na federação (sem PoW) |
 | **Spark** | Layer 2 | Statechains + FROST | Instantâneo | Dependência de descarte de chaves pelos operadores |
@@ -18,7 +18,7 @@ Documento de referência rápida sobre a camada base do Bitcoin, suas principais
 
 ---
 
-## 1. On-Chain (BTC) — Camada Base
+## 1. On-Chain: Camada base
 
 A blockchain principal do Bitcoin funciona como a camada de liquidação final (*settlement*). Todas as transações confirmadas aqui são imutáveis e auditáveis publicamente.
 
@@ -32,7 +32,7 @@ A blockchain principal do Bitcoin funciona como a camada de liquidação final (
 
 ---
 
-## 2. Lightning Network — Pagamentos Instantâneos (Layer 2)
+## 2. Lightning Network: Pagamentos instantâneos (Layer 2)
 
 Proposta em 2015 por Joseph Poon e Thaddeus Dryja, a Lightning é uma rede de canais de pagamento off-chain ancorada na blockchain principal.
 
@@ -47,7 +47,7 @@ Proposta em 2015 por Joseph Poon e Thaddeus Dryja, a Lightning é uma rede de ca
 
 ---
 
-## 3. Liquid Network — Sidechain Federada
+## 3. Liquid Network: Sidechain federada
 
 Desenvolvida pela Blockstream (2018), a Liquid é uma sidechain atrelada ao Bitcoin via **two-way peg** (1 L-BTC = 1 BTC travado on-chain).
 
@@ -61,7 +61,7 @@ Desenvolvida pela Blockstream (2018), a Liquid é uma sidechain atrelada ao Bitc
 
 ---
 
-## 4. Spark — Layer 2 via Statechains
+## 4. Spark: Layer 2 via Statechains
 
 Criado pela Lightspark (lançado em beta em 2025), o protocolo Spark utiliza o conceito de **statechains** com assinaturas de limiar **FROST** para transferir UTXOs sem precisar de canais de pagamento.
 
@@ -78,7 +78,7 @@ Criado pela Lightspark (lançado em beta em 2025), o protocolo Spark utiliza o c
 
 ---
 
-## 5. Ark — Protocolo de UTXOs Virtuais (VTXOs)
+## 5. Ark: Protocolo de UTXOs Virtuais (VTXOs)
 
 Proposto por Burak Keceli (2023) e em mainnet desde 2026, o Ark introduz o conceito de **commit-chain** para o ecossistema Bitcoin.
 
@@ -97,7 +97,7 @@ Proposto por Burak Keceli (2023) e em mainnet desde 2026, o Ark introduz o conce
 
 ---
 
-## 6. DePix — Stablecoin de BRL na Liquid
+## 6. DePix: Stablecoin de BRL na Liquid
 
 O DePix é uma stablecoin lastreada 1:1 no Real Brasileiro emitida pela Eulen na Liquid Network, utilizando **Taproot Assets**.
 
@@ -108,7 +108,7 @@ O DePix é uma stablecoin lastreada 1:1 no Real Brasileiro emitida pela Eulen na
 
 ---
 
-## 7. Monero (XMR) — Privacidade por Padrão
+## 7. Monero: Privacidade por padrão
 
 Embora seja uma blockchain independente e não uma camada do Bitcoin, o Monero é frequentemente analisado como modelo de comparação para privacidade em nível de protocolo.
 
