@@ -1,32 +1,29 @@
-#### On-Chain (BTC) — O Cofre
-A rede principal (Layer 1). Segurança máxima via Proof of Work, ~10 minutos por bloco, 3-7 transações por segundo. É onde o Bitcoin nasceu em 2009. **Serve para guardar valor a longo prazo** — é o "ouro digital". Ninguém pode congelar, reverter ou censurar.
+#### On-Chain (BTC)
+> Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
+> **Pontos fortes:** liquidação na rede principal, sem depender de uma federação de segunda camada.
+> **Limitações:** transações são públicas, as taxas podem variar e confirmações não devem ser tratadas como reversíveis.
 
-#### Lightning (Sats) — Pagamentos Instantâneos
-Camada 2 mais madura (desde 2015). Canais de pagamento multisig onde as transações ocorrem off-chain; só a abertura e fechamento vão para a blockchain. **Instantâneo (<1s), quase gratuito (<$0,01)**. +17.000 nós, ~4.900 BTC de capacidade. **Serve para pagamentos do dia a dia e micropagamentos**.
+#### Lightning
+> Rede de pagamentos construída sobre Bitcoin. Os canais permitem realizar pagamentos sem registrar cada operação individualmente na blockchain; abrir ou fechar um canal pode envolver uma transação on-chain. <br/>
+> **Pontos fortes:** pode ser conveniente para pagamentos frequentes e de menor valor. <br/>
+> **Limitações:** a experiência depende de liquidez, roteamento, carteira e taxas. Pagamentos não são sempre instantâneos nem gratuitos.
 
-#### Liquid (L-BTC) — Sidechain Rápida e Privada
-Blockchain paralela (não é Layer 2) criada pela Blockstream em 2018. Blocos de 1 minuto, taxa fixa de ~R$ 0,05, **Confidential Transactions** (ninguém vê valores nem tipos de ativo). Suporta múltiplos ativos (L-BTC, DePix, USDT) na mesma carteira. Operada por federação de 15+ empresas. **Serve para uso diário, comércio e privacidade**.
+#### Liquid (L-BTC)
+> Sidechain do Bitcoin operada por uma federação. O L-BTC é usado para movimentar valor e pagar taxas na rede, que também suporta outros ativos. Confidential Transactions podem ocultar valores e tipos de ativo, mas não tornam toda a atividade invisível. <br/>
+> **Pontos fortes:** suporta ativos emitidos na rede e pode oferecer confirmações mais frequentes. <br/>
+> **Limitações:** depende do modelo federado; taxas e condições variam conforme a rede e a carteira.
 
-#### Spark — Stablecoins Nativas no Bitcoin
-Layer 2 da Lightspark (David Marcus, ex-PayPal), em beta desde 2025. Usa **statechains** e FROST: o dinheiro não se move, o que muda é quem tem a chave do cofre. **Instantâneo e gratuito dentro da rede**. Suporta USDT e USDB nativos. Modelo 1-de-n (basta 1 operador honesto). **Serve para stablecoins e pagamentos instantâneos sem canais**.
+#### Spark
+> Infraestrutura de pagamentos sobre Bitcoin que usa mecanismos de assinatura distribuída, incluindo FROST. As garantias dependem da implementação, dos operadores participantes e da carteira utilizada. <br/>
+> **Pontos fortes:** busca simplificar pagamentos e a movimentação de ativos sem exigir a gestão direta de canais Lightning tradicionais. <br/>
+> **Limitações:** verifique os ativos compatíveis, os operadores envolvidos, as taxas e como funciona a saída para Bitcoin.
 
-#### Ark — Onboarding Sem Canais
-Layer 2 proposta em 2023 por Burak. Usa **UTXOs compartilhados** e **VTXOs** (UTXOs virtuais). Sem abrir canais, sem liquidez prévia, sem nó online. Saída unilateral garantida. ⚠️ **VTXO expira** — se não renovar, pode perder o saldo. Dois projetos: **Arkade** (US 5,2M) e **Bark** (US 5,1M). **Serve como ponte de entrada/saída, não como cofre**.
+#### Ark
+> Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador. <br/>
+> **Pontos fortes:** busca simplificar pagamentos e reduzir a necessidade de gerir canais. <br/>
+> **Limitações:** VTXOs têm prazo de validade e podem exigir renovação ou saída antes do vencimento. As condições variam conforme a implementação.
 
+#### DePix
+> Ativo emitido na Liquid Network. Carteiras compatíveis com a Liquid podem armazenar e transacionar DePix; confira a compatibilidade e as condições da carteira antes de usar.
 
-#### 📊 Tabela Rápida
-Rede | Velocidade | Custo | Segurança | Melhor uso
--- | -- | -- | -- | --
-On-Chain | ~10 min | Variável | Máxima (PoW) | Guardar valor
-Lightning | < 1s | < $0,01 | Alta | Pagamentos diários
-Liquid | 1 min | ~R$ 0,05 | Média (federação) | Uso diário + privacidade
-Spark | Instantâneo | Gratuito | Média (1-de-n) | Stablecoins nativas
-Ark | Instantâneo | Quase zero | Média (VTXO expira) | Onboarding sem canais
-
-#### Regra de Ouro
-> "Camada base guarda. Segunda camada move>"
-
-- **Valor parado por muito tempo** → Bitcoin on-chain (cofre)
-- **Valor em movimento frequente** → Lightning, Liquid, Spark ou Ark (ponte)
-
-Ninguém carrega a poupança inteira no bolso, nem vai ao mercado com o cofre. A pilha do Bitcoin funciona igual.
+> “Camada 2”, “sidechain”, “instantâneo” e “sem custódia” não são, por si só, garantias de segurança. Compare o modelo de confiança, os custos e as condições de saída de cada rede.
