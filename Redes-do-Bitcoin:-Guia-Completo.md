@@ -9,7 +9,7 @@ Guia prático para entender a camada base do Bitcoin, suas redes de pagamentos r
 | :--- | :--- | :--- | :--- | :--- |
 | **1. On-Chain** | O **Cofre / Cartório** | ~30–60 min | Grandes valores e liquidação definitiva | Taxas mais altas; lento para o dia a dia |
 | **2. Lightning** | A **Comanda de Bar / PIX** | Instantâneo | Compras diárias e micropagamentos | Exige gerenciar canais e liquidez |
-| **3. Liquid** | O **Consórcio de Empresas** | ~1–2 min | Transações sigilosas e Stablecoins (Tether/DePix) | Depende da confiança em uma federação |
+| **3. Liquid** | O **Consórcio de Empresas** | ~1–2 min | Valores e ativos ocultos; Stablecoins (Tether/DePix) | Depende da confiança em uma federação |
 | **4. Spark** | O **Vale-Moeda Digital** | Instantâneo | Pagamentos rápidos sem precisar gerenciar canais | Depende de servidores honestos |
 | **5. Ark** | A **Conta Compartilhada** | Instantâneo | Pagamentos rápidos e baratos em lote | Saída de emergência exige esperar 24h |
 | **6. DePix** | O **Real Digital (BRL)** | ~1 min | Rampa de PIX para o ecossistema Liquid/Bitcoin | Depende da empresa emissora (Eulen) |
@@ -41,7 +41,7 @@ A Liquid é uma rede paralela (*sidechain*) conectada ao Bitcoin. Nela, 1 L-BTC 
 
 * **Como pensar nela:** Uma rede privada operada por um consórcio internacional de exchanges e empresas do setor.
 * **Recursos principais:**
-  * **Transações Confidenciais:** Oculta para o público quem enviou, quem recebeu e qual foi o valor/ativo transferido.
+  * **Transações Confidenciais:** Oculta para o público os valores e os tipos de ativo transferidos. Os endereços de remetente e destinatário continuam visíveis na blockchain.
   * **Tokens e Stablecoins:** Suporta dólares digitais (USDT) e reais (DePix).
 * **Limitação:** A segurança não depende de mineradores, mas sim da reputação do grupo de empresas que gerencia a rede.
 
